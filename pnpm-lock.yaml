@@ -21,8 +21,8 @@ importers:
         specifier: https://github.com/MercuryWorkshop/scramjet/archive/refs/tags/latest.tar.gz
         version: https://github.com/MercuryWorkshop/scramjet/archive/refs/tags/latest.tar.gz
       '@mercuryworkshop/wisp-js':
-        specifier: ^0.4.0
-        version: 0.4.0(utf-8-validate@6.0.5)
+        specifier: ^0.4.1
+        version: 0.4.1(utf-8-validate@6.0.5)
       '@supabase/supabase-js':
         specifier: ^2.45.4
         version: 2.84.0(bufferutil@4.0.9)(utf-8-validate@6.0.5)
@@ -100,8 +100,8 @@ packages:
     resolution: {tarball: https://github.com/MercuryWorkshop/scramjet/archive/refs/tags/latest.tar.gz}
     version: 2.0.0-alpha
 
-  '@mercuryworkshop/wisp-js@0.4.0':
-    resolution: {integrity: sha512-rtUSxW8krWS5RGtcFomnoQl/9nrsDnUh7duPcJeQtIqnt5txB7AZJEa6N87CD7UXJzCZVijr1mUHwZy0kHJ+fQ==}
+  '@mercuryworkshop/wisp-js@0.4.1':
+    resolution: {integrity: sha512-104LwiXiuhti/e32gmv0Da0u0yuLFDHX8JawCzleTPWJ5t5qTX4EYi4E7/ucbjBPN9wwVPWHE5g5yGqzl/NzQA==}
     hasBin: true
 
   '@supabase/auth-js@2.84.0':
@@ -522,6 +522,10 @@ packages:
     resolution: {integrity: sha512-Ag3wB2o37wslZS19hZqorUnrnzSkpOVy+IiiDEiTqNubEYpYuHWIf6K4psgN2ZWKExS4xhVCrRVfb/wfW8fWJA==}
     engines: {node: '>= 10'}
 
+  ipaddr.js@2.3.0:
+    resolution: {integrity: sha512-Zv/pA+ciVFbCSBBjGfaKUya/CcGmUHzTydLMaTwrUUEM2DIEO3iZvueGxmacvmN50fGpGVKeTXpb2LcYQxeVdg==}
+    engines: {node: '>= 10'}
+
   is-extglob@2.1.1:
     resolution: {integrity: sha512-SbKbANkN603Vi4jEZv49LeVJMn4yGwsbzZworEoyEiutsN3nJYdbO36zfhGJ6QEDpOZIFkDtnq5JRxmvl3jsoQ==}
     engines: {node: '>=0.10.0'}
@@ -910,11 +914,11 @@ snapshots:
       parse-domain: 8.2.2
       set-cookie-parser: 2.7.2
 
-  '@mercuryworkshop/wisp-js@0.4.0(utf-8-validate@6.0.5)':
+  '@mercuryworkshop/wisp-js@0.4.1(utf-8-validate@6.0.5)':
     dependencies:
       bufferutil: 4.0.9
       commander: 14.0.2
-      ipaddr.js: 2.2.0
+      ipaddr.js: 2.3.0
       ws: 8.18.3(bufferutil@4.0.9)(utf-8-validate@6.0.5)
     transitivePeerDependencies:
       - utf-8-validate
@@ -1383,6 +1387,8 @@ snapshots:
   ipaddr.js@1.9.1: {}
 
   ipaddr.js@2.2.0: {}
+
+  ipaddr.js@2.3.0: {}
 
   is-extglob@2.1.1: {}
 
